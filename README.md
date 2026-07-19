@@ -111,4 +111,3 @@ Retired. Awarded only to contributors whose code was archived in the 2020 Arctic
 
 MIT — do whatever you want with this.
 
-<!-- pr-2 -->
